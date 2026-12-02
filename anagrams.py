@@ -6,8 +6,8 @@
 # Inp : s1 = "Hey", s2 = "Hi"
 # Out: False
 
-a = input("Enter First String :")
-b = input("Enter Second String :")
+a = input("Enter First String :").lower()
+b = input("Enter Second String :").lower()
 
 first = {}
 second = {}
